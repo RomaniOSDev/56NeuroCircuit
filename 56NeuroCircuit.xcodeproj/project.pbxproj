@@ -1,0 +1,616 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		74BA29802F215935005A2C34 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74BA29762F215935005A2C34 /* Assets.xcassets */; };
+		74BA29822F215935005A2C34 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74BA297A2F215935005A2C34 /* LaunchScreen.storyboard */; };
+		74BA29832F215935005A2C34 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74BA297C2F215935005A2C34 /* Main.storyboard */; };
+		74BA29842F215935005A2C34 /* CognitiveEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29502F215935005A2C34 /* CognitiveEngine.swift */; };
+		74BA29852F215935005A2C34 /* FlowMathEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29512F215935005A2C34 /* FlowMathEngine.swift */; };
+		74BA29862F215935005A2C34 /* MemoryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29522F215935005A2C34 /* MemoryEngine.swift */; };
+		74BA29872F215935005A2C34 /* PatternEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29532F215935005A2C34 /* PatternEngine.swift */; };
+		74BA29882F215935005A2C34 /* StroopEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29542F215935005A2C34 /* StroopEngine.swift */; };
+		74BA29892F215935005A2C34 /* Color+Neural.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29562F215935005A2C34 /* Color+Neural.swift */; };
+		74BA298A2F215935005A2C34 /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29582F215935005A2C34 /* Achievement.swift */; };
+		74BA298B2F215935005A2C34 /* Circuit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29592F215935005A2C34 /* Circuit.swift */; };
+		74BA298C2F215935005A2C34 /* CognitiveGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA295A2F215935005A2C34 /* CognitiveGame.swift */; };
+		74BA298D2F215935005A2C34 /* CognitiveTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA295B2F215935005A2C34 /* CognitiveTask.swift */; };
+		74BA298E2F215935005A2C34 /* PhysicalActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA295C2F215935005A2C34 /* PhysicalActivity.swift */; };
+		74BA298F2F215935005A2C34 /* TrainingProgram.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA295D2F215935005A2C34 /* TrainingProgram.swift */; };
+		74BA29902F215935005A2C34 /* ProgressStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA295F2F215935005A2C34 /* ProgressStorage.swift */; };
+		74BA29912F215935005A2C34 /* ActiveCircuitViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29612F215935005A2C34 /* ActiveCircuitViewModel.swift */; };
+		74BA29922F215935005A2C34 /* CircuitBuilderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29622F215935005A2C34 /* CircuitBuilderViewModel.swift */; };
+		74BA29932F215935005A2C34 /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29642F215935005A2C34 /* CheckLink.swift */; };
+		74BA29942F215935005A2C34 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29652F215935005A2C34 /* InternetViewController.swift */; };
+		74BA29952F215935005A2C34 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29662F215935005A2C34 /* LoaderViewController.swift */; };
+		74BA29962F215935005A2C34 /* ActiveCircuitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29682F215935005A2C34 /* ActiveCircuitView.swift */; };
+		74BA29972F215935005A2C34 /* CircuitBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29692F215935005A2C34 /* CircuitBuilderView.swift */; };
+		74BA29982F215935005A2C34 /* CognitiveGamesLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA296A2F215935005A2C34 /* CognitiveGamesLibrary.swift */; };
+		74BA29992F215935005A2C34 /* DualInsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA296B2F215935005A2C34 /* DualInsightsView.swift */; };
+		74BA299A2F215935005A2C34 /* GameTaskViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA296C2F215935005A2C34 /* GameTaskViews.swift */; };
+		74BA299B2F215935005A2C34 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA296D2F215935005A2C34 /* HomeView.swift */; };
+		74BA299C2F215935005A2C34 /* HomeViewWrappers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA296E2F215935005A2C34 /* HomeViewWrappers.swift */; };
+		74BA299D2F215935005A2C34 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA296F2F215935005A2C34 /* OnboardingView.swift */; };
+		74BA299E2F215935005A2C34 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29702F215935005A2C34 /* ProfileView.swift */; };
+		74BA299F2F215935005A2C34 /* StandaloneGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29712F215935005A2C34 /* StandaloneGameView.swift */; };
+		74BA29A02F215935005A2C34 /* TrainingHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29722F215935005A2C34 /* TrainingHistoryView.swift */; };
+		74BA29A12F215935005A2C34 /* TrainingProgramsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29732F215935005A2C34 /* TrainingProgramsView.swift */; };
+		74BA29A22F215935005A2C34 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29752F215935005A2C34 /* AppDelegate.swift */; };
+		74BA29A32F215935005A2C34 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA29772F215935005A2C34 /* ContentView.swift */; };
+		74BA29A42F215935005A2C34 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA297D2F215935005A2C34 /* SceneDelegate.swift */; };
+		74BA29A52F215935005A2C34 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74BA297E2F215935005A2C34 /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		41574A50AC8B597A84EBB08C /* Pods-56NeuroCircuit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-56NeuroCircuit.debug.xcconfig"; path = "Target Support Files/Pods-56NeuroCircuit/Pods-56NeuroCircuit.debug.xcconfig"; sourceTree = "<group>"; };
+		7408F6202F1B7A7D0000D719 /* 56NeuroCircuit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 56NeuroCircuit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		74BA29502F215935005A2C34 /* CognitiveEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CognitiveEngine.swift; sourceTree = "<group>"; };
+		74BA29512F215935005A2C34 /* FlowMathEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowMathEngine.swift; sourceTree = "<group>"; };
+		74BA29522F215935005A2C34 /* MemoryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryEngine.swift; sourceTree = "<group>"; };
+		74BA29532F215935005A2C34 /* PatternEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatternEngine.swift; sourceTree = "<group>"; };
+		74BA29542F215935005A2C34 /* StroopEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StroopEngine.swift; sourceTree = "<group>"; };
+		74BA29562F215935005A2C34 /* Color+Neural.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Neural.swift"; sourceTree = "<group>"; };
+		74BA29582F215935005A2C34 /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		74BA29592F215935005A2C34 /* Circuit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Circuit.swift; sourceTree = "<group>"; };
+		74BA295A2F215935005A2C34 /* CognitiveGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CognitiveGame.swift; sourceTree = "<group>"; };
+		74BA295B2F215935005A2C34 /* CognitiveTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CognitiveTask.swift; sourceTree = "<group>"; };
+		74BA295C2F215935005A2C34 /* PhysicalActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysicalActivity.swift; sourceTree = "<group>"; };
+		74BA295D2F215935005A2C34 /* TrainingProgram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingProgram.swift; sourceTree = "<group>"; };
+		74BA295F2F215935005A2C34 /* ProgressStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStorage.swift; sourceTree = "<group>"; };
+		74BA29612F215935005A2C34 /* ActiveCircuitViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveCircuitViewModel.swift; sourceTree = "<group>"; };
+		74BA29622F215935005A2C34 /* CircuitBuilderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircuitBuilderViewModel.swift; sourceTree = "<group>"; };
+		74BA29642F215935005A2C34 /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		74BA29652F215935005A2C34 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		74BA29662F215935005A2C34 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		74BA29682F215935005A2C34 /* ActiveCircuitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveCircuitView.swift; sourceTree = "<group>"; };
+		74BA29692F215935005A2C34 /* CircuitBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircuitBuilderView.swift; sourceTree = "<group>"; };
+		74BA296A2F215935005A2C34 /* CognitiveGamesLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CognitiveGamesLibrary.swift; sourceTree = "<group>"; };
+		74BA296B2F215935005A2C34 /* DualInsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DualInsightsView.swift; sourceTree = "<group>"; };
+		74BA296C2F215935005A2C34 /* GameTaskViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameTaskViews.swift; sourceTree = "<group>"; };
+		74BA296D2F215935005A2C34 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		74BA296E2F215935005A2C34 /* HomeViewWrappers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewWrappers.swift; sourceTree = "<group>"; };
+		74BA296F2F215935005A2C34 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		74BA29702F215935005A2C34 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		74BA29712F215935005A2C34 /* StandaloneGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandaloneGameView.swift; sourceTree = "<group>"; };
+		74BA29722F215935005A2C34 /* TrainingHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingHistoryView.swift; sourceTree = "<group>"; };
+		74BA29732F215935005A2C34 /* TrainingProgramsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingProgramsView.swift; sourceTree = "<group>"; };
+		74BA29752F215935005A2C34 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		74BA29762F215935005A2C34 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		74BA29772F215935005A2C34 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		74BA29782F215935005A2C34 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		74BA29792F215935005A2C34 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		74BA297B2F215935005A2C34 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		74BA297D2F215935005A2C34 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		74BA297E2F215935005A2C34 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		AC306F96DA2CB8C848AF2B92 /* Pods_56NeuroCircuit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_56NeuroCircuit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4A2880F5AE77711250A8879 /* Pods-56NeuroCircuit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-56NeuroCircuit.release.xcconfig"; path = "Target Support Files/Pods-56NeuroCircuit/Pods-56NeuroCircuit.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7408F61D2F1B7A7D0000D719 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0661A74F5AB8169B370523F1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AC306F96DA2CB8C848AF2B92 /* Pods_56NeuroCircuit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6500B41D527995CCFE21E805 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				41574A50AC8B597A84EBB08C /* Pods-56NeuroCircuit.debug.xcconfig */,
+				D4A2880F5AE77711250A8879 /* Pods-56NeuroCircuit.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		7408F6172F1B7A7D0000D719 = {
+			isa = PBXGroup;
+			children = (
+				74BA297F2F215935005A2C34 /* 56NeuroCircuit */,
+				7408F6212F1B7A7D0000D719 /* Products */,
+				6500B41D527995CCFE21E805 /* Pods */,
+				0661A74F5AB8169B370523F1 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		7408F6212F1B7A7D0000D719 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7408F6202F1B7A7D0000D719 /* 56NeuroCircuit.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		74BA29552F215935005A2C34 /* Engines */ = {
+			isa = PBXGroup;
+			children = (
+				74BA29502F215935005A2C34 /* CognitiveEngine.swift */,
+				74BA29512F215935005A2C34 /* FlowMathEngine.swift */,
+				74BA29522F215935005A2C34 /* MemoryEngine.swift */,
+				74BA29532F215935005A2C34 /* PatternEngine.swift */,
+				74BA29542F215935005A2C34 /* StroopEngine.swift */,
+			);
+			path = Engines;
+			sourceTree = "<group>";
+		};
+		74BA29572F215935005A2C34 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				74BA29562F215935005A2C34 /* Color+Neural.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		74BA295E2F215935005A2C34 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				74BA29582F215935005A2C34 /* Achievement.swift */,
+				74BA29592F215935005A2C34 /* Circuit.swift */,
+				74BA295A2F215935005A2C34 /* CognitiveGame.swift */,
+				74BA295B2F215935005A2C34 /* CognitiveTask.swift */,
+				74BA295C2F215935005A2C34 /* PhysicalActivity.swift */,
+				74BA295D2F215935005A2C34 /* TrainingProgram.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		74BA29602F215935005A2C34 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				74BA295F2F215935005A2C34 /* ProgressStorage.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		74BA29632F215935005A2C34 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				74BA29612F215935005A2C34 /* ActiveCircuitViewModel.swift */,
+				74BA29622F215935005A2C34 /* CircuitBuilderViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		74BA29672F215935005A2C34 /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				74BA29642F215935005A2C34 /* CheckLink.swift */,
+				74BA29652F215935005A2C34 /* InternetViewController.swift */,
+				74BA29662F215935005A2C34 /* LoaderViewController.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		74BA29742F215935005A2C34 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				74BA29672F215935005A2C34 /* LoadingView */,
+				74BA29682F215935005A2C34 /* ActiveCircuitView.swift */,
+				74BA29692F215935005A2C34 /* CircuitBuilderView.swift */,
+				74BA296A2F215935005A2C34 /* CognitiveGamesLibrary.swift */,
+				74BA296B2F215935005A2C34 /* DualInsightsView.swift */,
+				74BA296C2F215935005A2C34 /* GameTaskViews.swift */,
+				74BA296D2F215935005A2C34 /* HomeView.swift */,
+				74BA296E2F215935005A2C34 /* HomeViewWrappers.swift */,
+				74BA296F2F215935005A2C34 /* OnboardingView.swift */,
+				74BA29702F215935005A2C34 /* ProfileView.swift */,
+				74BA29712F215935005A2C34 /* StandaloneGameView.swift */,
+				74BA29722F215935005A2C34 /* TrainingHistoryView.swift */,
+				74BA29732F215935005A2C34 /* TrainingProgramsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		74BA297F2F215935005A2C34 /* 56NeuroCircuit */ = {
+			isa = PBXGroup;
+			children = (
+				74BA29552F215935005A2C34 /* Engines */,
+				74BA29572F215935005A2C34 /* Extensions */,
+				74BA295E2F215935005A2C34 /* Models */,
+				74BA29602F215935005A2C34 /* Storage */,
+				74BA29632F215935005A2C34 /* ViewModels */,
+				74BA29742F215935005A2C34 /* Views */,
+				74BA29752F215935005A2C34 /* AppDelegate.swift */,
+				74BA29762F215935005A2C34 /* Assets.xcassets */,
+				74BA29772F215935005A2C34 /* ContentView.swift */,
+				74BA29782F215935005A2C34 /* Info.plist */,
+				74BA297A2F215935005A2C34 /* LaunchScreen.storyboard */,
+				74BA297C2F215935005A2C34 /* Main.storyboard */,
+				74BA297D2F215935005A2C34 /* SceneDelegate.swift */,
+				74BA297E2F215935005A2C34 /* ViewController.swift */,
+			);
+			path = 56NeuroCircuit;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7408F61F2F1B7A7D0000D719 /* 56NeuroCircuit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7408F6332F1B7A7E0000D719 /* Build configuration list for PBXNativeTarget "56NeuroCircuit" */;
+			buildPhases = (
+				8A5E16D461E9E751C36A4F8A /* [CP] Check Pods Manifest.lock */,
+				7408F61C2F1B7A7D0000D719 /* Sources */,
+				7408F61D2F1B7A7D0000D719 /* Frameworks */,
+				7408F61E2F1B7A7D0000D719 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = 56NeuroCircuit;
+			productName = 56NeuroCircuit;
+			productReference = 7408F6202F1B7A7D0000D719 /* 56NeuroCircuit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7408F6182F1B7A7D0000D719 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					7408F61F2F1B7A7D0000D719 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 7408F61B2F1B7A7D0000D719 /* Build configuration list for PBXProject "56NeuroCircuit" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7408F6172F1B7A7D0000D719;
+			productRefGroup = 7408F6212F1B7A7D0000D719 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7408F61F2F1B7A7D0000D719 /* 56NeuroCircuit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7408F61E2F1B7A7D0000D719 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74BA29802F215935005A2C34 /* Assets.xcassets in Resources */,
+				74BA29822F215935005A2C34 /* LaunchScreen.storyboard in Resources */,
+				74BA29832F215935005A2C34 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		8A5E16D461E9E751C36A4F8A /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-56NeuroCircuit-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7408F61C2F1B7A7D0000D719 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74BA29842F215935005A2C34 /* CognitiveEngine.swift in Sources */,
+				74BA29852F215935005A2C34 /* FlowMathEngine.swift in Sources */,
+				74BA29862F215935005A2C34 /* MemoryEngine.swift in Sources */,
+				74BA29872F215935005A2C34 /* PatternEngine.swift in Sources */,
+				74BA29882F215935005A2C34 /* StroopEngine.swift in Sources */,
+				74BA29892F215935005A2C34 /* Color+Neural.swift in Sources */,
+				74BA298A2F215935005A2C34 /* Achievement.swift in Sources */,
+				74BA298B2F215935005A2C34 /* Circuit.swift in Sources */,
+				74BA298C2F215935005A2C34 /* CognitiveGame.swift in Sources */,
+				74BA298D2F215935005A2C34 /* CognitiveTask.swift in Sources */,
+				74BA298E2F215935005A2C34 /* PhysicalActivity.swift in Sources */,
+				74BA298F2F215935005A2C34 /* TrainingProgram.swift in Sources */,
+				74BA29902F215935005A2C34 /* ProgressStorage.swift in Sources */,
+				74BA29912F215935005A2C34 /* ActiveCircuitViewModel.swift in Sources */,
+				74BA29922F215935005A2C34 /* CircuitBuilderViewModel.swift in Sources */,
+				74BA29932F215935005A2C34 /* CheckLink.swift in Sources */,
+				74BA29942F215935005A2C34 /* InternetViewController.swift in Sources */,
+				74BA29952F215935005A2C34 /* LoaderViewController.swift in Sources */,
+				74BA29962F215935005A2C34 /* ActiveCircuitView.swift in Sources */,
+				74BA29972F215935005A2C34 /* CircuitBuilderView.swift in Sources */,
+				74BA29982F215935005A2C34 /* CognitiveGamesLibrary.swift in Sources */,
+				74BA29992F215935005A2C34 /* DualInsightsView.swift in Sources */,
+				74BA299A2F215935005A2C34 /* GameTaskViews.swift in Sources */,
+				74BA299B2F215935005A2C34 /* HomeView.swift in Sources */,
+				74BA299C2F215935005A2C34 /* HomeViewWrappers.swift in Sources */,
+				74BA299D2F215935005A2C34 /* OnboardingView.swift in Sources */,
+				74BA299E2F215935005A2C34 /* ProfileView.swift in Sources */,
+				74BA299F2F215935005A2C34 /* StandaloneGameView.swift in Sources */,
+				74BA29A02F215935005A2C34 /* TrainingHistoryView.swift in Sources */,
+				74BA29A12F215935005A2C34 /* TrainingProgramsView.swift in Sources */,
+				74BA29A22F215935005A2C34 /* AppDelegate.swift in Sources */,
+				74BA29A32F215935005A2C34 /* ContentView.swift in Sources */,
+				74BA29A42F215935005A2C34 /* SceneDelegate.swift in Sources */,
+				74BA29A52F215935005A2C34 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		74BA297A2F215935005A2C34 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74BA29792F215935005A2C34 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		74BA297C2F215935005A2C34 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74BA297B2F215935005A2C34 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		7408F6342F1B7A7E0000D719 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 41574A50AC8B597A84EBB08C /* Pods-56NeuroCircuit.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = 56NeuroCircuit/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "W-NeuroCircuit";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.emi.wn3r0c1rc;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7408F6352F1B7A7E0000D719 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D4A2880F5AE77711250A8879 /* Pods-56NeuroCircuit.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = 56NeuroCircuit/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "W-NeuroCircuit";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.emi.wn3r0c1rc;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7408F6362F1B7A7E0000D719 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7408F6372F1B7A7E0000D719 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7408F61B2F1B7A7D0000D719 /* Build configuration list for PBXProject "56NeuroCircuit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7408F6362F1B7A7E0000D719 /* Debug */,
+				7408F6372F1B7A7E0000D719 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7408F6332F1B7A7E0000D719 /* Build configuration list for PBXNativeTarget "56NeuroCircuit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7408F6342F1B7A7E0000D719 /* Debug */,
+				7408F6352F1B7A7E0000D719 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7408F6182F1B7A7D0000D719 /* Project object */;
+}
